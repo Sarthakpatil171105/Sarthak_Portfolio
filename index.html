@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarthak Patil | Web Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+    .hero h1 {
+        font-size: 4rem !important;
+    }
+    .name-teal {
+        font-size: 4rem !important;
+    }
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+    <div class="nav-brand">SP</div>
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-bg-circle c1"></div>
+    <div class="hero-bg-circle c2"></div>
+    <div class="hero-inner">
+        <div class="hero-content">
+            <div class="hero-eyebrow"><span></span> Available for opportunities</div>
+            <h1>
+                <span class="name-dim">Hello,<br>I'm </span><span class="name-teal">Sarthak<br>Patil.</span>
+            </h1>
+            <div class="hero-typing-wrap">
+                <span id="typed-text"></span><span class="typing-cursor"></span>
+            </div>
+            <p class="hero-desc">
+                A passionate web developer and programmer who loves turning complex problems into elegant, real-world solutions — from machine learning classifiers to smart automation systems.
+            </p>
+            <div class="hero-btns">
+                <a href="#projects" class="btn-primary">View My Projects</a>
+                <a href="#contact" class="btn-outline">Get In Touch</a>
+            </div>
+        </div>
+        <div class="hero-photo-wrap">
+            <div class="hero-photo-ring2"></div>
+            <div class="hero-photo-ring"></div>
+            <!-- Place sarthak_image.jpeg in the same folder as index.html -->
+            <img class="hero-photo" src="sarthak_image.jpeg" alt="Sarthak Patil"
+                 onerror="this.style.background='linear-gradient(135deg,#5EEAD4,#818CF8)'; this.removeAttribute('src');">
+            <div class="hero-photo-glow"></div>
+            <div class="hero-photo-dot"></div>
+        </div>
+    </div>
+    <div class="hero-scroll">
+        <div class="scroll-line"></div> Scroll down
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="section-label reveal">About Me</div>
+    <div class="about-grid">
+        <div class="about-text reveal">
+            <h2 class="section-title">Building ideas<br>into reality.</h2>
+            <p>I'm <strong>Sarthak Patil</strong>, a web developer and programmer from India. I enjoy working across the stack — writing clean front-end interfaces and solving deep algorithmic problems with the same enthusiasm.</p>
+            <p>My work spans <strong>web development, Python automation, Java systems, and even quantum machine learning</strong> — always driven by real-world impact and practical problem solving.</p>
+            <a href="mailto:patilsarthak1711@gmail.com" class="btn-primary" style="margin-top:16px;">Say Hello →</a>
+        </div>
+        <div class="about-stats reveal reveal-delay-2">
+            <div class="stat-card">
+                <div class="stat-num">3+</div>
+                <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">6</div>
+                <div class="stat-label">Tech Skills</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">∞</div>
+                <div class="stat-label">Curiosity</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-num">100%</div>
+                <div class="stat-label">Commitment</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills-section">
+    <div class="section-label reveal">Technical Skills</div>
+    <h2 class="section-title reveal">What I work with.</h2>
+    <div class="skills-grid">
+        <div class="skill-item reveal reveal-delay-1">
+            <div class="skill-icon">🌐</div>
+            <div class="skill-header">
+                <span class="skill-name">Web Development (HTML/CSS/JS)</span>
+                <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+        </div>
+        <div class="skill-item reveal reveal-delay-2">
+            <div class="skill-icon">🐍</div>
+            <div class="skill-header">
+                <span class="skill-name">Python</span>
+                <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+        </div>
+        <div class="skill-item reveal reveal-delay-1">
+            <div class="skill-icon">☕</div>
+            <div class="skill-header">
+                <span class="skill-name">Java</span>
+                <span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+        </div>
+        <div class="skill-item reveal reveal-delay-2">
+            <div class="skill-icon">🗄️</div>
+            <div class="skill-header">
+                <span class="skill-name">MySQL</span>
+                <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+        <div class="skill-item reveal reveal-delay-1">
+            <div class="skill-icon">⚡</div>
+            <div class="skill-header">
+                <span class="skill-name">C++</span>
+                <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="78"></div></div>
+        </div>
+        <div class="skill-item reveal reveal-delay-2">
+            <div class="skill-icon">🧮</div>
+            <div class="skill-header">
+                <span class="skill-name">DSA (Data Structures & Algorithms)</span>
+                <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <div class="section-label reveal">Projects</div>
+    <h2 class="section-title reveal">Things I've built.</h2>
+    <div class="projects-grid">
+        <div class="project-card featured reveal">
+            <div class="featured-content">
+                <div class="featured-badge">Featured Project</div>
+                <div class="project-num">PROJECT 01</div>
+                <div class="project-title">Unified Quantum Machine Learning Classifier for Astronomical Object Classification</div>
+                <div class="project-desc">
+                    A cutting-edge research project combining quantum computing and machine learning to classify astronomical objects — stars, galaxies, and quasars. Implements quantum circuits alongside classical ML pipelines for enhanced accuracy on complex astronomical datasets.
+                </div>
+                <div class="project-tags">
+                    <span class="tag highlight">Quantum ML</span>
+                    <span class="tag highlight">Python</span>
+                    <span class="tag">Astronomy</span>
+                    <span class="tag">Classification</span>
+                    <span class="tag">Research</span>
+                </div>
+            </div>
+            <div class="project-visual">🔭</div>
+        </div>
+        <div class="project-card reveal reveal-delay-1">
+            <div class="project-num">PROJECT 02</div>
+            <div class="project-title">Automated Home Window System with Storm, Dust & Rain Detection</div>
+            <div class="project-desc">
+                A smart home automation system that automatically closes windows during storms, dust storms, and rain using environmental sensors. Protects the home with intelligent shutter control — no manual intervention needed.
+            </div>
+            <div class="project-tags">
+                <span class="tag highlight">IoT</span>
+                <span class="tag highlight">Automation</span>
+                <span class="tag">Sensors</span>
+                <span class="tag">Smart Home</span>
+            </div>
+        </div>
+        <div class="project-card reveal reveal-delay-2">
+            <div class="project-num">PROJECT 03 · EVS</div>
+            <div class="project-title">Smart Scarecrow: Fully Automatic Crop Protection System</div>
+            <div class="project-desc">
+                An environment-conscious, fully automatic scarecrow system designed to protect crops without harming wildlife. Built as an EVS project to reduce agricultural losses through intelligent, sustainable automation.
+            </div>
+            <div class="project-tags">
+                <span class="tag highlight">EVS</span>
+                <span class="tag highlight">Automation</span>
+                <span class="tag">Agriculture</span>
+                <span class="tag">Sustainability</span>
+                <span class="tag">IoT</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+    <div class="section-label reveal">Contact</div>
+    <div class="contact-inner">
+        <div class="contact-left reveal">
+            <h2 class="section-title">Let's work<br>together.</h2>
+            <p>Have a project in mind, an opportunity to share, or just want to say hello? My inbox is always open.</p>
+            <div class="contact-links">
+                <a href="mailto:patilsarthak1711@gmail.com" class="contact-link">
+                    <div class="contact-link-icon">✉️</div>
+                    <div>
+                        <span class="contact-link-label">Email</span>
+                        <span class="contact-link-value">patilsarthak1711@gmail.com</span>
+                    </div>
+                </a>
+                <a href="https://www.linkedin.com/in/sarthakpatil1711" class="contact-link" target="_blank">
+
+                    <div class="contact-link-icon">💼</div>
+                    <div>
+                        <span class="contact-link-label">LinkedIn</span>
+                        <span class="contact-link-value">linkedin.com/in/sarthakpatil</span>
+                    </div>
+                </a>
+                <a href="#" class="contact-link">
+                    <div class="contact-link-icon">🐙</div>
+                    <div>
+                        <span class="contact-link-label">GitHub</span>
+                        <span class="contact-link-value">github.com/sarthakpatil</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+        <div class="contact-form reveal reveal-delay-2">
+            <div class="form-group">
+                <label>Your Name</label>
+                <input type="text" placeholder="John Doe">
+            </div>
+            <div class="form-group">
+                <label>Your Email</label>
+                <input type="email" placeholder="john@example.com">
+            </div>
+            <div class="form-group">
+                <label>Message</label>
+                <textarea rows="5" placeholder="Tell me about your project or opportunity..."></textarea>
+            </div>
+            <button class="form-submit">Send Message →</button>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <span class="footer-brand">Sarthak Patil</span>
+    <p>Designed & built with passion · 2025</p>
+    <p>patilsarthak1711@gmail.com</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
